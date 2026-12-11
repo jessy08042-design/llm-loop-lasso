@@ -1,0 +1,16 @@
+__pycache__/
+venv/
+data/
+.ipynb_checkpoints/
+*.egg-info
+omim_scrape/
++!/omim_scrape/*.py
+_my_constants.py
+test.ipynb
+test/
+# Local credentials
+.env
+.env.*
+_my_constants.py
+*api_key*.txt
+*.pem
